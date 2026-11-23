@@ -1,0 +1,32 @@
+[
+    {
+        "username": "Nino",
+        "type": "withdrawal",
+        "amount": 20.0,
+        "date": "2026-11-14 14:59:34"
+    },
+    {
+        "username": "Nino",
+        "type": "deposit",
+        "amount": 100.0,
+        "date": "2026-11-14 15:00:04"
+    },
+    {
+        "username": "Ninog",
+        "type": "deposit",
+        "amount": 100.0,
+        "date": "2026-11-18 00:10:26"
+    },
+    {
+        "username": "Ninog",
+        "type": "withdrawal",
+        "amount": 50.0,
+        "date": "2026-11-18 00:10:40"
+    },
+    {
+        "username": "ninogogo",
+        "type": "deposit",
+        "amount": 5000.0,
+        "date": "2026-11-18 21:51:41"
+    }
+]

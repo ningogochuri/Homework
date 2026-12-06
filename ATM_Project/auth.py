@@ -4,8 +4,6 @@ import secrets
 from json_manager import read_data, write_data
 from validators import validate_username, validate_password
 
-
-# პაროლს ქმნის უსაფრთხო ჰეშად უნიკალური salt-ის გამოყენებით
 def hash_password(password):
     salt = secrets.token_bytes(16)
 
@@ -18,8 +16,6 @@ def hash_password(password):
 
     return salt.hex(), password_hash.hex()
 
-
-# ამოწმებს შეყვანილი პაროლი ემთხვევა თუ არა შენახულ ჰეშს
 def verify_password(password, salt, stored_hash):
     password_hash = hashlib.pbkdf2_hmac(
         "sha256",
@@ -30,8 +26,6 @@ def verify_password(password, salt, stored_hash):
 
     return secrets.compare_digest(password_hash.hex(), stored_hash)
 
-
-# არეგისტრირებს ახალ მომხმარებელს
 def register_user():
     users = read_data("data/users.json")
 
